@@ -15,3 +15,5 @@
 ![Daily Linux homepage with chapter navigation and search](assets/home.webp)
 
 ![Dual boot chapter showing what to check before making disk changes](assets/chapter.webp)
+
+<p align="center">Made by <a href="https://github.com/perhapsabdul"><strong>Abdul Rahman</strong></a></p>
